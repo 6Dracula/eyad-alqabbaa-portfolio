@@ -1,200 +1,525 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Eyad Alqabbaa — Full-Stack Developer | AI &amp; Automation</title>
-  <meta name="description" content="Full-Stack Developer and Computer Science graduate in Riyadh, Saudi Arabia. React front ends, Python back ends, and automation that runs privately on local LLMs." />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eyad Alqabbaa — Full-Stack Developer &amp; AI Engineer</title>
+  <meta name="description" content="Portfolio of Eyad Alqabbaa — full-stack developer and AI engineer in Riyadh, Saudi Arabia. DeepGuard deepfake detection, OpenClaw AI agent, AI support chat widget, data analysis and Power BI showcases.">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <nav class="nav container" aria-label="Main">
-      <a class="brand" href="#top" aria-label="Eyad Alqabbaa — home">EA<span class="brand-dot">.</span></a>
-      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#top">Eyad Alqabbaa<span class="brand-dot">.</span></a>
+      <button class="nav-toggle" aria-controls="nav-menu" aria-expanded="false" aria-label="Toggle navigation">
         <span class="nav-toggle-bar"></span>
         <span class="nav-toggle-bar"></span>
         <span class="nav-toggle-bar"></span>
       </button>
       <ul class="nav-menu" id="nav-menu">
         <li><a href="#projects">Projects</a></li>
-        <li><a href="#experience">Experience</a></li>
+        <li><a href="#saudi-dashboard">Dashboard</a></li>
         <li><a href="#skills">Skills</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a class="nav-cta" href="#contact">Contact</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="nav-cta" href="https://github.com/6Dracula" target="_blank" rel="noopener">GitHub</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="main">
-    <!-- ============ HERO ============ -->
-    <section class="hero container" id="top">
-      <p class="hero-eyebrow reveal">Full-Stack Developer <span class="sep" aria-hidden="true">/</span> AI &amp; Automation</p>
-      <h1 class="hero-name reveal">Eyad<br />Alqabbaa</h1>
-      <p class="hero-bio reveal">
-        Computer Science graduate (King Saud University) who takes AI from model to
-        working product: React front ends, Python back ends, and automation that runs
-        privately on local LLMs. Seeking AI/ML and full-stack roles in Saudi Arabia.
-      </p>
-      <ul class="hero-meta reveal" role="list">
-        <li>Riyadh, Saudi Arabia</li>
-        <li><a href="mailto:eyadalqabbaa@gmail.com">eyadalqabbaa@gmail.com</a></li>
-        <li><a href="https://linkedin.com/in/eyadalqabbaa" rel="me">linkedin.com/in/eyadalqabbaa</a></li>
-      </ul>
-      <dl class="hero-stats reveal">
-        <div><dt>~91%</dt><dd>deepfake detection accuracy (ViT)</dd></div>
-        <div><dt>190,905</dt><dd>images benchmarked across 3 model families</dd></div>
-        <div><dt>0</dt><dd>cloud dependencies in the support platform</dd></div>
-      </dl>
-    </section>
-
-    <!-- ============ PROJECTS ============ -->
-    <section class="section container" id="projects" aria-labelledby="projects-h">
-      <h2 class="section-title" id="projects-h">Key Projects</h2>
-
-      <article class="project project-featured reveal">
-        <div class="project-head">
-          <h3>DeepGuard</h3>
-          <p class="project-sub">Deepfake Detection Web App · Graduation Project</p>
-          <ul class="tags" role="list">
-            <li>React</li><li>TensorFlow</li><li>Keras</li><li>Hugging Face</li>
-          </ul>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top">
+      <div class="container">
+        <p class="hero-eyebrow">Full-Stack Developer <span class="sep">·</span> AI Engineer <span class="sep">·</span> Riyadh, Saudi Arabia</p>
+        <h1 class="hero-name">Eyad Alqabbaa</h1>
+        <p class="hero-bio">
+          I build production-grade web applications and AI systems — from deepfake detection
+          platforms and autonomous AI agents to real-time support widgets and analytics pipelines.
+          Python and TypeScript across the stack, with a soft spot for shipping things that actually run.
+        </p>
+        <div class="hero-meta">
+          <a href="mailto:eyalqabbaa6@gmail.com">eyalqabbaa6@gmail.com</a>
+          <a href="https://github.com/6Dracula" target="_blank" rel="noopener">github.com/6Dracula</a>
+          <span>Riyadh, Saudi Arabia</span>
         </div>
-        <ul class="project-points" role="list">
-          <li>React app that classifies face images as real or fake, with a confidence score and heatmap per prediction.</li>
-          <li>Benchmarked ResNet, EfficientNet, and Vision Transformer models on <strong>190,905 images</strong>; selected the Vision Transformer at <strong>~91% accuracy</strong> versus 73–79% for the CNNs.</li>
-          <li>Improved detection of ChatGPT- and Gemini-generated images by adding generated samples to the training data.</li>
-        </ul>
-      </article>
-
-      <div class="project-pair">
-        <article class="project reveal">
-          <div class="project-head">
-            <h3>OpenClaw</h3>
-            <p class="project-sub">Autonomous AI Agent System</p>
-            <ul class="tags" role="list">
-              <li>AWS</li><li>Google Cloud</li><li>Local Deployment</li>
-            </ul>
+        <dl class="hero-stats">
+          <div>
+            <dt>BSc</dt>
+            <dd>Computer Science — Al-Zaytoonah University, Jordan (2025)</dd>
           </div>
-          <ul class="project-points" role="list">
-            <li>Deployed the agent on AWS and Google Cloud, then migrated it to run locally on a laptop.</li>
-            <li>Developed custom skills; the agent learns new skills and handles scheduling with minimal human input.</li>
-            <li>Automated end-to-end content creation — AI video, voice narration, and images continuously without manual intervention.</li>
-          </ul>
-        </article>
-
-        <article class="project reveal">
-          <div class="project-head">
-            <h3>AI Support Chat Widget</h3>
-            <p class="project-sub">Customer Support Platform</p>
-            <ul class="tags" role="list">
-              <li>Python</li><li>Flask</li><li>SQLite</li><li>n8n</li><li>Ollama (Qwen2.5-Coder)</li>
-            </ul>
+          <div>
+            <dt>AI · Full-Stack · Data</dt>
+            <dd>Deep learning, agent systems, analytics — one portfolio</dd>
           </div>
-          <ul class="project-points" role="list">
-            <li>Real-time support platform with an embedded chat widget, Flask backend, and SQLite ticket management.</li>
-            <li>Automated query routing with n8n webhooks to a locally hosted LLM — low-latency answers, no cloud dependency.</li>
-            <li>Privacy-first session model: automatic cleanup, instant history clearing on close, inactivity timeouts.</li>
-          </ul>
-        </article>
+          <div>
+            <dt>React · Python</dt>
+            <dd>Primary stack, plus FastAPI, Flask, SQL and Ollama</dd>
+          </div>
+        </dl>
       </div>
     </section>
 
-    <!-- ============ EXPERIENCE ============ -->
-    <section class="section container" id="experience" aria-labelledby="experience-h">
-      <h2 class="section-title" id="experience-h">Experience</h2>
-      <ol class="timeline" role="list">
-        <li class="timeline-item reveal">
-          <p class="timeline-date">Jan 2026 – Feb 2026</p>
-          <div class="timeline-body">
-            <h3>Network &amp; Systems Trainee</h3>
-            <p class="timeline-org">Seven Levels · Riyadh</p>
-            <ul role="list">
-              <li>Mapped network topology, hardware, and IP addressing of a live environment; organized server racks and structured cabling.</li>
-              <li>Installed and configured server OS with DHCP and DNS; produced logical network diagrams and tested connectivity across server clusters.</li>
-              <li>Monitored uptime with command-line tools, resolved connectivity issues, and presented final architecture recommendations.</li>
-            </ul>
-          </div>
-        </li>
-        <li class="timeline-item reveal">
-          <p class="timeline-date">Jan 2020 – Mar 2020</p>
-          <div class="timeline-body">
-            <h3>IT Trainee</h3>
-            <p class="timeline-org">Technical &amp; Vocational Training Corporation (TVTC) · Riyadh</p>
-            <ul role="list">
-              <li>Diagnosed and resolved hardware, software, and connectivity issues for staff in an IT support placement.</li>
-              <li>Maintained routine systems and wrote technical documentation.</li>
-            </ul>
-          </div>
-        </li>
-      </ol>
-    </section>
+    <!-- ================= PROJECTS ================= -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
 
-    <!-- ============ SKILLS ============ -->
-    <section class="section container" id="skills" aria-labelledby="skills-h">
-      <h2 class="section-title" id="skills-h">Technical Skills</h2>
-      <div class="skills-grid">
-        <div class="skill-group reveal">
-          <h3>Languages</h3>
-          <ul class="tags" role="list"><li>Python</li><li>JavaScript</li><li>SQL</li></ul>
+        <!-- filter tabs -->
+        <div class="filter-tabs" role="tablist" aria-label="Filter projects by track">
+          <button class="filter-tab active" role="tab" aria-selected="true" data-filter="all">All <span class="count">5</span></button>
+          <button class="filter-tab" role="tab" aria-selected="false" data-filter="ai">AI &amp; Full-Stack <span class="count">3</span></button>
+          <button class="filter-tab" role="tab" aria-selected="false" data-filter="data">Data Analysis <span class="count">1</span></button>
+          <button class="filter-tab" role="tab" aria-selected="false" data-filter="bi">Power BI / BI <span class="count">1</span></button>
         </div>
-        <div class="skill-group reveal">
-          <h3>Web</h3>
-          <ul class="tags" role="list"><li>React</li><li>Tailwind CSS</li><li>REST APIs</li></ul>
-        </div>
-        <div class="skill-group reveal">
-          <h3>AI &amp; Data</h3>
-          <ul class="tags" role="list"><li>TensorFlow/Keras</li><li>Pandas &amp; NumPy</li><li>Local LLMs (Ollama)</li><li>n8n Automation</li></ul>
-        </div>
-        <div class="skill-group reveal">
-          <h3>Tools &amp; Systems</h3>
-          <ul class="tags" role="list"><li>Git &amp; GitHub</li><li>Power BI</li><li>Networking (DHCP/DNS)</li></ul>
+
+        <div class="projects-grid" id="projects-grid">
+
+          <!-- ========== DeepGuard (featured) ========== -->
+          <article class="project project-featured reveal" data-category="ai">
+            <div class="project-head">
+              <h3>DeepGuard AI — Deepfake Detection Platform</h3>
+              <p class="project-sub">Flagship project · AI &amp; Full-Stack</p>
+              <ul class="tags">
+                <li>Python</li><li>React</li><li>TypeScript</li><li>FastAPI</li><li>EfficientNet</li><li>Grad-CAM</li><li>Docker</li>
+              </ul>
+              <ul class="project-points">
+                <li><strong>Full-stack deepfake detection:</strong> drag &amp; drop analysis with verdict, confidence and explainability heatmap.</li>
+                <li><strong>EfficientNet-B0</strong> image classifier with <strong>Grad-CAM</strong> explainability.</li>
+                <li><strong>FastAPI</strong> backend serving inference; <strong>React + Vite + TypeScript</strong> frontend.</li>
+                <li><strong>Dockerized</strong> deployment pipeline.</li>
+                <li>Real-time preview with <strong>upload → analyze → explain → decide</strong> pipeline.</li>
+              </ul>
+              <div class="project-actions">
+                <button class="btn" data-modal-open="deepguard-modal">View detection showcase</button>
+              </div>
+            </div>
+            <div class="project-media" aria-label="DeepGuard detection results">
+              <figure>
+                <img src="public/deepguard-real.png" alt="DeepGuard detection results: portrait classified as Real with 95% confidence, saliency heatmap and the Upload–Analyze–Explain–Decide pipeline" loading="lazy">
+                <figcaption>Real media — verdict <strong>Real, 95%</strong> confidence</figcaption>
+              </figure>
+              <figure>
+                <img src="public/deepguard-ai.png" alt="DeepGuard detection results: AI-generated portrait flagged with 99% confidence and explainability heatmap" loading="lazy">
+                <figcaption>AI-generated — flagged <strong>99%</strong> confidence</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <!-- ========== OpenClaw ========== -->
+          <article class="project project-card reveal" data-category="ai">
+            <div class="project-head">
+              <h3>OpenClaw — Autonomous AI Agent System</h3>
+              <p class="project-sub">AI &amp; Full-Stack</p>
+              <ul class="tags">
+                <li>Python</li><li>TypeScript</li><li>Docker</li><li>LLM</li>
+              </ul>
+            </div>
+            <ul class="project-points">
+              <li><strong>Autonomous agent</strong> with skills, schedulers and multi-channel messaging.</li>
+              <li><strong>MCP servers</strong> for tool integration.</li>
+              <li>Sub-agent orchestration and long-running task management.</li>
+              <li><strong>Migrated cloud deployment to local hardware</strong> for cost and data control.</li>
+            </ul>
+            <figure class="project-diagram" aria-label="OpenClaw architecture diagram">
+              <svg viewBox="0 0 560 190" role="img" aria-label="OpenClaw architecture: channels feed an agent core with skills, scheduler and memory; results flow to content output; a migration arrow shows cloud to local hardware.">
+                <defs>
+                  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 0 L 10 5 L 0 10 z" fill="#e8b04b"/>
+                  </marker>
+                </defs>
+                <!-- channels -->
+                <rect x="8" y="30" width="110" height="52" rx="8" class="dg-box"/>
+                <text x="63" y="52" text-anchor="middle" class="dg-label">Messaging</text>
+                <text x="63" y="68" text-anchor="middle" class="dg-sub">channels</text>
+                <!-- core -->
+                <rect x="170" y="14" width="180" height="120" rx="8" class="dg-box dg-core"/>
+                <text x="260" y="36" text-anchor="middle" class="dg-label">Agent core</text>
+                <rect x="184" y="48" width="70" height="26" rx="5" class="dg-box"/>
+                <text x="219" y="65" text-anchor="middle" class="dg-sub">skills</text>
+                <rect x="266" y="48" width="70" height="26" rx="5" class="dg-box"/>
+                <text x="301" y="65" text-anchor="middle" class="dg-sub">scheduler</text>
+                <rect x="184" y="84" width="152" height="26" rx="5" class="dg-box"/>
+                <text x="260" y="101" text-anchor="middle" class="dg-sub">memory + sub-agents</text>
+                <!-- output -->
+                <rect x="404" y="30" width="148" height="52" rx="8" class="dg-box"/>
+                <text x="478" y="52" text-anchor="middle" class="dg-label">Content &amp; tools</text>
+                <text x="478" y="68" text-anchor="middle" class="dg-sub">MCP servers</text>
+                <!-- links -->
+                <line x1="118" y1="56" x2="166" y2="56" class="dg-line" marker-end="url(#arrow)"/>
+                <line x1="350" y1="56" x2="400" y2="56" class="dg-line" marker-end="url(#arrow)"/>
+                <!-- migration -->
+                <rect x="170" y="152" width="180" height="26" rx="5" class="dg-box"/>
+                <text x="260" y="169" text-anchor="middle" class="dg-sub">cloud → local hardware</text>
+                <line x1="260" y1="134" x2="260" y2="148" class="dg-line" marker-end="url(#arrow)"/>
+              </svg>
+              <figcaption>Architecture: channels → agent core → content &amp; tools, migrated from cloud to local hardware.</figcaption>
+            </figure>
+          </article>
+
+          <!-- ========== AI Support Chat Widget ========== -->
+          <article class="project project-card reveal" data-category="ai">
+            <div class="project-head">
+              <h3>AI Support Chat Widget</h3>
+              <p class="project-sub">AI &amp; Full-Stack · live Flask + SQLite backend</p>
+              <ul class="tags">
+                <li>Flask</li><li>SQLite</li><li>Ollama</li><li>JavaScript</li><li>Qwen2.5-Coder</li>
+              </ul>
+            </div>
+            <ul class="project-points">
+              <li><strong>Embeddable support widget</strong> with ticket lifecycle stored in SQLite.</li>
+              <li><strong>Flask API</strong> backend (<code>app.py</code> + <code>database.py</code>).</li>
+              <li><strong>Qwen2.5-Coder via Ollama</strong> drafts AI replies; humans escalate and close.</li>
+              <li>Agent reads and triages tickets from a local tool (<code>read_ticket.py</code>).</li>
+            </ul>
+            <figure class="project-diagram" aria-label="AI support chat widget architecture diagram">
+              <svg viewBox="0 0 560 150" role="img" aria-label="Support widget architecture: visitor chat runs in an embedded widget, calls the Flask API over SQLite; Ollama with Qwen2.5-Coder drafts replies; an agent tool reads tickets.">
+                <defs>
+                  <marker id="arrow2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 0 L 10 5 L 0 10 z" fill="#e8b04b"/>
+                  </marker>
+                </defs>
+                <rect x="8" y="48" width="112" height="52" rx="8" class="dg-box"/>
+                <text x="64" y="70" text-anchor="middle" class="dg-label">Visitor</text>
+                <text x="64" y="86" text-anchor="middle" class="dg-sub">embedded widget</text>
+                <rect x="172" y="48" width="112" height="52" rx="8" class="dg-box dg-core"/>
+                <text x="228" y="70" text-anchor="middle" class="dg-label">Flask API</text>
+                <text x="228" y="86" text-anchor="middle" class="dg-sub">app.py</text>
+                <rect x="336" y="14" width="112" height="52" rx="8" class="dg-box"/>
+                <text x="392" y="36" text-anchor="middle" class="dg-label">SQLite</text>
+                <text x="392" y="52" text-anchor="middle" class="dg-sub">support_system.db</text>
+                <rect x="336" y="82" width="112" height="52" rx="8" class="dg-box"/>
+                <text x="392" y="104" text-anchor="middle" class="dg-label">Ollama</text>
+                <text x="392" y="120" text-anchor="middle" class="dg-sub">Qwen2.5-Coder</text>
+                <rect x="480" y="48" width="72" height="52" rx="8" class="dg-box"/>
+                <text x="516" y="70" text-anchor="middle" class="dg-label">Agent</text>
+                <text x="516" y="86" text-anchor="middle" class="dg-sub">triage</text>
+                <line x1="120" y1="74" x2="168" y2="74" class="dg-line" marker-end="url(#arrow2)"/>
+                <line x1="284" y1="62" x2="332" y2="44" class="dg-line" marker-end="url(#arrow2)"/>
+                <line x1="284" y1="86" x2="332" y2="104" class="dg-line" marker-end="url(#arrow2)"/>
+                <line x1="448" y1="74" x2="476" y2="74" class="dg-line" marker-end="url(#arrow2)"/>
+              </svg>
+              <figcaption>Widget → Flask API → SQLite + Ollama; the agent triages tickets locally.</figcaption>
+            </figure>
+          </article>
+
+          <!-- ========== Data analysis (expandable showcase) ========== -->
+          <article class="project project-card project-wide reveal" data-category="data">
+            <div class="project-head">
+              <h3>SaaS Sales &amp; Retention Analysis</h3>
+              <p class="project-sub">Data Analysis · Python, pandas, Matplotlib</p>
+              <ul class="tags">
+                <li>Python</li><li>pandas</li><li>Matplotlib</li><li>cohort analysis</li><li>KPI design</li>
+              </ul>
+            </div>
+            <ul class="project-points">
+              <li><strong>1,680 customers</strong> across 18 monthly cohorts, 518 churned — full lifecycle analysis.</li>
+              <li><strong>Revenue +24.2%</strong> compounded monthly: 8K → 309K SAR per month.</li>
+              <li><strong>Cohort retention</strong> analysis: month-1 holds at 88%, month-6 at 76%.</li>
+              <li><strong>Plan-tier churn:</strong> Enterprise 6.5% vs Starter 38.7% — the annual-contract moat.</li>
+            </ul>
+            <div class="kpi-strip" aria-label="Key performance indicators">
+              <div class="kpi"><span class="kpi-value">2.53M</span><span class="kpi-label">SAR revenue</span></div>
+              <div class="kpi"><span class="kpi-value">1,217</span><span class="kpi-label">active customers</span></div>
+              <div class="kpi"><span class="kpi-value">30.8%</span><span class="kpi-label">churn rate</span></div>
+              <div class="kpi"><span class="kpi-value">246 SAR</span><span class="kpi-label">ARPU</span></div>
+              <div class="kpi"><span class="kpi-value">+24.2%</span><span class="kpi-label">net MRR growth</span></div>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-ghost show-toggle" data-target="da-showcase" aria-expanded="false" aria-controls="da-showcase">View full showcase</button>
+            </div>
+
+            <div class="showcase" id="da-showcase" hidden>
+              <h4>Key findings</h4>
+              <ol class="findings">
+                <li><strong>Revenue grew 24.2% compounded monthly</strong> — from 8K SAR (2024-07) to a 309K SAR peak (2025-12).</li>
+                <li><strong>Retention is the growth engine.</strong> Month-1 retention holds at 88%, month-3 at 79%, month-6 at 76%. The 2025-05 cohort is the strongest (month-1: 98%).</li>
+                <li><strong>Enterprise is the churn moat.</strong> Enterprise churns at 6.5% vs Starter at 38.7% — annual-contract pricing and onboarding pay off.</li>
+                <li><strong>Healthy plan mix:</strong> Starter drives 8% of volume, but Pro + Business + Enterprise deliver 92% of revenue.</li>
+                <li><strong>ARPU rises with segment maturity</strong> — Enterprise ARPU is a multiple of Starter's, supporting upmarket expansion.</li>
+              </ol>
+
+              <h4>Chart gallery</h4>
+              <div class="gallery">
+                <figure>
+                  <img src="public/images/data-analysis/revenue_growth.png" alt="Monthly revenue growth by signup cohort — 8K to 309K SAR" loading="lazy">
+                  <figcaption>Revenue growth — 24.2% monthly compounding</figcaption>
+                </figure>
+                <figure>
+                  <img src="public/images/data-analysis/cohort_retention.png" alt="Cohort retention curves — month-1 88%, month-6 76%" loading="lazy">
+                  <figcaption>Cohort retention — month-1 88%, month-6 76%</figcaption>
+                </figure>
+                <figure>
+                  <img src="public/images/data-analysis/churn_by_plan.png" alt="Churn rate by plan tier — Enterprise 6.5% vs Starter 38.7%" loading="lazy">
+                  <figcaption>Churn by plan — Enterprise 6.5% vs Starter 38.7%</figcaption>
+                </figure>
+                <figure>
+                  <img src="public/images/data-analysis/plan_mix.png" alt="Revenue share by plan tier — 92% from Pro and above" loading="lazy">
+                  <figcaption>Plan mix — 92% of revenue above Starter</figcaption>
+                </figure>
+                <figure>
+                  <img src="public/images/data-analysis/arpu_by_segment.png" alt="ARPU by customer segment" loading="lazy">
+                  <figcaption>ARPU by segment — upmarket expansion case</figcaption>
+                </figure>
+              </div>
+
+              <h4>Methodology</h4>
+              <ul class="project-points">
+                <li>Seeded generator (<code>generate_data.py</code>, seed 42): 1,680 customers across 18 monthly cohorts; per-customer monthly churn hazard rising before month 6, then decaying; Enterprise protected by 12-month annual contracts.</li>
+                <li>Retention = share of a signup cohort with no churn invoice before month N.</li>
+                <li>Charts rendered with Matplotlib (Agg, dark palette matched to this portfolio, 160 dpi PNG); KPIs exported to <code>kpis.json</code>.</li>
+                <li>Source project: <code>D:\projects\data-analysis-demo</code> — generator, analysis scripts and exports included.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- ========== Saudi BI dashboard card ========== -->
+          <article class="project project-card project-wide reveal" data-category="bi">
+            <div class="bi-card-grid">
+              <div class="project-head">
+                <h3>Saudi Vision 2030 — Regional KPI Dashboard</h3>
+                <p class="project-sub">Power BI / BI · star-schema model, DAX measures, interactive web dashboard</p>
+                <ul class="tags">
+                  <li>Power BI</li><li>DAX</li><li>SQL</li><li>Python</li><li>data modeling</li>
+                </ul>
+                <ul class="project-points">
+                  <li><strong>44.9B SAR</strong> total revenue over 20 quarters (2021-Q1 → 2025-Q4), 5 regions, 4 sectors, 3 channels.</li>
+                  <li><strong>Star-schema model</strong> (DimDate / DimRegion / FactSales) with 15+ production DAX measures.</li>
+                  <li><strong>16.8% CAGR</strong>, Q4 seasonal spike, post-Ramadan Q1 dip — calibrated to Saudi market structure.</li>
+                  <li>Full <strong>DAX measure library</strong> and data-model documentation included for Power BI Desktop rebuild.</li>
+                </ul>
+                <div class="project-actions">
+                  <a class="btn" href="#saudi-dashboard">Open interactive dashboard ↓</a>
+                </div>
+              </div>
+              <figure class="bi-preview">
+                <img src="public/images/saudi-bi/dashboard_preview.png" alt="Saudi Vision 2030 dashboard preview — line, bar, donut and matrix charts in dark theme" loading="lazy">
+                <figcaption>Dashboard preview — rendered from the same dataset</figcaption>
+              </figure>
+            </div>
+          </article>
+
         </div>
       </div>
     </section>
 
-    <!-- ============ EDUCATION ============ -->
-    <section class="section container" id="education" aria-labelledby="education-h">
-      <h2 class="section-title" id="education-h">Education &amp; Languages</h2>
-      <div class="edu-grid">
-        <div class="edu-card reveal">
-          <h3>B.Sc. Computer Science</h3>
-          <p class="timeline-org">King Saud University · Riyadh</p>
-          <p class="timeline-date">Jan 2021 – Jan 2026</p>
+    <!-- ================= SAUDI BI INTERACTIVE DASHBOARD ================= -->
+    <section class="section dash-section" id="saudi-dashboard">
+      <div class="container">
+        <h2 class="section-title">Saudi Vision 2030 — interactive dashboard</h2>
+        <p class="dash-sub">
+          Power BI-style dashboard rendered live in the browser from the same 1,200-row fact table
+          (20 quarters × 5 regions × 4 sectors × 3 channels). Toggle regions to filter every chart and KPI.
+        </p>
+
+        <div class="chip-row" role="group" aria-label="Filter by region">
+          <button class="chip chip-all active" data-region="all" aria-pressed="true">All regions</button>
+          <!-- region chips injected by script.js -->
         </div>
-        <div class="edu-card reveal">
-          <h3>Diploma in Computer Science</h3>
-          <p class="timeline-org">King Saud University Community College · Riyadh</p>
-          <p class="timeline-date">Aug 2018 – Dec 2020</p>
+
+        <div class="kpi-row" id="dash-kpis" aria-live="polite">
+          <!-- KPI cards injected by script.js -->
         </div>
-        <div class="edu-card reveal">
-          <h3>Languages</h3>
-          <p class="edu-lang">Arabic — Native</p>
-          <p class="edu-lang">English — Professional Working Proficiency</p>
+
+        <div class="dash-grid">
+          <figure class="dash-chart dash-wide">
+            <figcaption>Revenue by quarter (M SAR) — one line per selected region</figcaption>
+            <div id="chart-line" class="chart-holder"></div>
+          </figure>
+          <figure class="dash-chart">
+            <figcaption>Regional share of revenue</figcaption>
+            <div id="chart-donut" class="chart-holder"></div>
+          </figure>
+          <figure class="dash-chart">
+            <figcaption>Sector totals (M SAR, all regions)</figcaption>
+            <div id="chart-bar" class="chart-holder"></div>
+          </figure>
+        </div>
+
+        <p class="dash-note">
+          Source: seeded synthetic dataset calibrated to Saudi market structure (Riyadh largest, Q4 spike, Q1 dip).
+          Model &amp; measures: <code>saudi-powerbi-demo/DATA_MODEL.md</code>, <code>DAX_MEASURES.md</code>, <code>saudi_kpi_dataset.csv</code>.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section" id="experience">
+      <div class="container">
+        <h2 class="section-title">Experience</h2>
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-date">2026</div>
+            <div class="timeline-body">
+              <h3>Freelance Full-Stack &amp; AI Developer</h3>
+              <p class="timeline-org">Self-employed · Riyadh, Saudi Arabia</p>
+              <ul>
+                <li>Designed and shipped DeepGuard AI, an end-to-end deepfake detection platform (EfficientNet + FastAPI + React).</li>
+                <li>Built OpenClaw, an autonomous AI agent system with skills, schedulers, MCP servers and sub-agent orchestration.</li>
+                <li>Delivered an AI support chat widget with Flask/SQLite backend and Ollama-powered draft replies.</li>
+                <li>Built analytics deliverables: SaaS retention analysis and a Saudi Vision 2030 Power BI dashboard package.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-date">2024 – 2025</div>
+            <div class="timeline-body">
+              <h3>Software &amp; AI Projects</h3>
+              <p class="timeline-org">Personal &amp; academic</p>
+              <ul>
+                <li>Completed BSc in Computer Science while building production-style systems end to end.</li>
+                <li>Standardized on Python (FastAPI, Flask, pandas) and TypeScript (React, Vite) as primary stack.</li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ CONTACT ============ -->
-    <section class="section container contact" id="contact" aria-labelledby="contact-h">
-      <h2 class="section-title" id="contact-h">Get in touch</h2>
-      <p class="contact-blurb reveal">Open to AI/ML and full-stack roles in Saudi Arabia — and remote opportunities.</p>
-      <p class="contact-links reveal">
-        <a class="btn" href="mailto:eyadalqabbaa@gmail.com">eyadalqabbaa@gmail.com</a>
-        <a class="btn btn-ghost" href="https://linkedin.com/in/eyadalqabbaa" rel="me">LinkedIn</a>
-      </p>
+    <!-- ================= SKILLS ================= -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-group reveal">
+            <h3>Languages</h3>
+            <ul class="tags">
+              <li>Python</li><li>TypeScript</li><li>JavaScript</li><li>SQL</li><li>DAX</li><li>HTML</li><li>CSS</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3>AI / ML</h3>
+            <ul class="tags">
+              <li>EfficientNet</li><li>Grad-CAM</li><li>Ollama</li><li>LLM agents</li><li>MCP</li><li>prompting</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Backend</h3>
+            <ul class="tags">
+              <li>FastAPI</li><li>Flask</li><li>SQLite</li><li>REST</li><li>Docker</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Frontend</h3>
+            <ul class="tags">
+              <li>React</li><li>Vite</li><li>HTML5</li><li>CSS3</li><li>SVG</li><li>accessible UI</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Data</h3>
+            <ul class="tags">
+              <li>pandas</li><li>Matplotlib</li><li>Power BI</li><li>data modeling</li><li>KPI design</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Tooling</h3>
+            <ul class="tags">
+              <li>Git</li><li>GitHub</li><li>Vercel</li><li>VS Code</li><li>Windows / Linux</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION ================= -->
+    <section class="section" id="education">
+      <div class="container">
+        <h2 class="section-title">Education &amp; languages</h2>
+        <div class="edu-grid">
+          <div class="edu-card reveal">
+            <h3>BSc Computer Science</h3>
+            <p>Al-Zaytoonah University, Jordan</p>
+            <p class="edu-lang">2025</p>
+          </div>
+          <div class="edu-card reveal">
+            <h3>Arabic</h3>
+            <p>Native</p>
+          </div>
+          <div class="edu-card reveal">
+            <h3>English</h3>
+            <p>Fluent</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p class="contact-blurb">
+          Open to full-stack and AI engineering work — product teams, agencies and founders.
+          Fastest route is email; code is on GitHub.
+        </p>
+        <div class="contact-links">
+          <a class="btn" href="mailto:eyalqabbaa6@gmail.com">eyalqabbaa6@gmail.com</a>
+          <a class="btn btn-ghost" href="https://github.com/6Dracula" target="_blank" rel="noopener">github.com/6Dracula</a>
+        </div>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© <span id="year">2026</span> Eyad Alqabbaa</p>
-      <p class="footer-note">Riyadh, Saudi Arabia</p>
+      <span>© <span id="year">2026</span> Eyad Alqabbaa</span>
+      <span>Built by hand — HTML, CSS, JS. No frameworks.</span>
     </div>
   </footer>
 
+  <!-- ================= DEEPGUARD MODAL ================= -->
+  <div class="modal" id="deepguard-modal" role="dialog" aria-modal="true" aria-labelledby="dg-modal-title" hidden>
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-panel" role="document">
+      <div class="modal-head">
+        <div>
+          <h3 id="dg-modal-title">DeepGuard AI — detection showcase</h3>
+          <p class="project-sub">Same model, two outcomes: explainable verdicts with saliency heatmaps.</p>
+        </div>
+        <button class="modal-close" data-modal-close aria-label="Close showcase">×</button>
+      </div>
+
+      <div class="dg-tabs" role="tablist" aria-label="Choose detection example">
+        <button class="dg-tab active" role="tab" aria-selected="true" data-dg="real">Real media — 95% confidence</button>
+        <button class="dg-tab" role="tab" aria-selected="false" data-dg="ai">AI-generated — 99% confidence</button>
+      </div>
+
+      <figure class="dg-shot" data-dg-panel="real">
+        <img src="public/deepguard-real.png" alt="DeepGuard verdict: Real at 95% confidence — preview portrait, saliency heatmap with hotspots on face and headscarf, and the four-step pipeline">
+        <figcaption>
+          <strong>Verdict: Real — 95% confidence.</strong> The saliency heatmap shows where the model looked:
+          hotspots concentrate on natural skin texture and fabric detail, with no GAN-typical frequency artifacts.
+        </figcaption>
+      </figure>
+
+      <figure class="dg-shot" data-dg-panel="ai" hidden>
+        <img src="public/deepguard-ai.png" alt="DeepGuard verdict: AI Generated at 99% confidence — preview portrait, explainability heatmap with hotspots on forehead, nose and cheeks">
+        <figcaption>
+          <strong>Verdict: AI Generated — 99% confidence.</strong> The explainability heatmap lights up the
+          forehead, nose and cheeks — regions where synthetic texture and blending artifacts betray the generator.
+        </figcaption>
+      </figure>
+
+      <h4 class="dg-heading">Pipeline</h4>
+      <ol class="dg-pipeline">
+        <li><strong>Upload</strong> — pixels decoded securely on-device or in a private cloud.</li>
+        <li><strong>Analyze</strong> — models scan spatial artifacts indicative of manipulation.</li>
+        <li><strong>Explain</strong> — saliency and region-level heatmaps show why the score was assigned.</li>
+        <li><strong>Decide</strong> — thresholds auto-flag risky media.</li>
+      </ol>
+
+      <h4 class="dg-heading">Technical highlights</h4>
+      <ul class="project-points dg-highlights">
+        <li><strong>EfficientNet-B0</strong> image classifier, fine-tuned for synthetic vs. real media.</li>
+        <li><strong>Grad-CAM</strong> explainability — every verdict ships with a region-level heatmap, not just a score.</li>
+        <li><strong>FastAPI</strong> inference backend; <strong>React + Vite + TypeScript</strong> frontend with real-time preview.</li>
+        <li><strong>Dockerized</strong> for reproducible deployment.</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="saudi-dashboard-data.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

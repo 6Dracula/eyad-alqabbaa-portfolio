@@ -1,0 +1,12 @@
+{
+  "name": "eyad-alqabbaa-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Portfolio of Eyad Alqabbaa — full-stack developer & AI engineer. Static HTML/CSS/JS, no framework, no build toolchain beyond a sanity build.",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node build.mjs && npx --yes serve -l 4173 ."
+  },
+  "keywords": ["portfolio", "full-stack", "ai", "power-bi"],
+  "license": "MIT"
+}
