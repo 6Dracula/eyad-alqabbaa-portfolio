@@ -1,0 +1,12 @@
+# --- Privacy gate: never commit CV files ---
+cv-public.txt
+*cv*.txt
+*CV*.txt
+*.pdf
+Eyad_Alqabbaa_CV.pdf
+cv-public*
+
+# --- OS / editor noise ---
+.DS_Store
+Thumbs.db
+desktop.ini

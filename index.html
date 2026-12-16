@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eyad Alqabbaa — Full-Stack Developer | AI &amp; Automation</title>
+  <meta name="description" content="Full-Stack Developer and Computer Science graduate in Riyadh, Saudi Arabia. React front ends, Python back ends, and automation that runs privately on local LLMs." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="brand" href="#top" aria-label="Eyad Alqabbaa — home">EA<span class="brand-dot">.</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a class="nav-cta" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero container" id="top">
+      <p class="hero-eyebrow reveal">Full-Stack Developer <span class="sep" aria-hidden="true">/</span> AI &amp; Automation</p>
+      <h1 class="hero-name reveal">Eyad<br />Alqabbaa</h1>
+      <p class="hero-bio reveal">
+        Computer Science graduate (King Saud University) who takes AI from model to
+        working product: React front ends, Python back ends, and automation that runs
+        privately on local LLMs. Seeking AI/ML and full-stack roles in Saudi Arabia.
+      </p>
+      <ul class="hero-meta reveal" role="list">
+        <li>Riyadh, Saudi Arabia</li>
+        <li><a href="mailto:eyadalqabbaa@gmail.com">eyadalqabbaa@gmail.com</a></li>
+        <li><a href="https://linkedin.com/in/eyadalqabbaa" rel="me">linkedin.com/in/eyadalqabbaa</a></li>
+      </ul>
+      <dl class="hero-stats reveal">
+        <div><dt>~91%</dt><dd>deepfake detection accuracy (ViT)</dd></div>
+        <div><dt>190,905</dt><dd>images benchmarked across 3 model families</dd></div>
+        <div><dt>0</dt><dd>cloud dependencies in the support platform</dd></div>
+      </dl>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section container" id="projects" aria-labelledby="projects-h">
+      <h2 class="section-title" id="projects-h">Key Projects</h2>
+
+      <article class="project project-featured reveal">
+        <div class="project-head">
+          <h3>DeepGuard</h3>
+          <p class="project-sub">Deepfake Detection Web App · Graduation Project</p>
+          <ul class="tags" role="list">
+            <li>React</li><li>TensorFlow</li><li>Keras</li><li>Hugging Face</li>
+          </ul>
+        </div>
+        <ul class="project-points" role="list">
+          <li>React app that classifies face images as real or fake, with a confidence score and heatmap per prediction.</li>
+          <li>Benchmarked ResNet, EfficientNet, and Vision Transformer models on <strong>190,905 images</strong>; selected the Vision Transformer at <strong>~91% accuracy</strong> versus 73–79% for the CNNs.</li>
+          <li>Improved detection of ChatGPT- and Gemini-generated images by adding generated samples to the training data.</li>
+        </ul>
+      </article>
+
+      <div class="project-pair">
+        <article class="project reveal">
+          <div class="project-head">
+            <h3>OpenClaw</h3>
+            <p class="project-sub">Autonomous AI Agent System</p>
+            <ul class="tags" role="list">
+              <li>AWS</li><li>Google Cloud</li><li>Local Deployment</li>
+            </ul>
+          </div>
+          <ul class="project-points" role="list">
+            <li>Deployed the agent on AWS and Google Cloud, then migrated it to run locally on a laptop.</li>
+            <li>Developed custom skills; the agent learns new skills and handles scheduling with minimal human input.</li>
+            <li>Automated end-to-end content creation — AI video, voice narration, and images continuously without manual intervention.</li>
+          </ul>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-head">
+            <h3>AI Support Chat Widget</h3>
+            <p class="project-sub">Customer Support Platform</p>
+            <ul class="tags" role="list">
+              <li>Python</li><li>Flask</li><li>SQLite</li><li>n8n</li><li>Ollama (Qwen2.5-Coder)</li>
+            </ul>
+          </div>
+          <ul class="project-points" role="list">
+            <li>Real-time support platform with an embedded chat widget, Flask backend, and SQLite ticket management.</li>
+            <li>Automated query routing with n8n webhooks to a locally hosted LLM — low-latency answers, no cloud dependency.</li>
+            <li>Privacy-first session model: automatic cleanup, instant history clearing on close, inactivity timeouts.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section container" id="experience" aria-labelledby="experience-h">
+      <h2 class="section-title" id="experience-h">Experience</h2>
+      <ol class="timeline" role="list">
+        <li class="timeline-item reveal">
+          <p class="timeline-date">Jan 2026 – Feb 2026</p>
+          <div class="timeline-body">
+            <h3>Network &amp; Systems Trainee</h3>
+            <p class="timeline-org">Seven Levels · Riyadh</p>
+            <ul role="list">
+              <li>Mapped network topology, hardware, and IP addressing of a live environment; organized server racks and structured cabling.</li>
+              <li>Installed and configured server OS with DHCP and DNS; produced logical network diagrams and tested connectivity across server clusters.</li>
+              <li>Monitored uptime with command-line tools, resolved connectivity issues, and presented final architecture recommendations.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <p class="timeline-date">Jan 2020 – Mar 2020</p>
+          <div class="timeline-body">
+            <h3>IT Trainee</h3>
+            <p class="timeline-org">Technical &amp; Vocational Training Corporation (TVTC) · Riyadh</p>
+            <ul role="list">
+              <li>Diagnosed and resolved hardware, software, and connectivity issues for staff in an IT support placement.</li>
+              <li>Maintained routine systems and wrote technical documentation.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section container" id="skills" aria-labelledby="skills-h">
+      <h2 class="section-title" id="skills-h">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-group reveal">
+          <h3>Languages</h3>
+          <ul class="tags" role="list"><li>Python</li><li>JavaScript</li><li>SQL</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Web</h3>
+          <ul class="tags" role="list"><li>React</li><li>Tailwind CSS</li><li>REST APIs</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>AI &amp; Data</h3>
+          <ul class="tags" role="list"><li>TensorFlow/Keras</li><li>Pandas &amp; NumPy</li><li>Local LLMs (Ollama)</li><li>n8n Automation</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Tools &amp; Systems</h3>
+          <ul class="tags" role="list"><li>Git &amp; GitHub</li><li>Power BI</li><li>Networking (DHCP/DNS)</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section container" id="education" aria-labelledby="education-h">
+      <h2 class="section-title" id="education-h">Education &amp; Languages</h2>
+      <div class="edu-grid">
+        <div class="edu-card reveal">
+          <h3>B.Sc. Computer Science</h3>
+          <p class="timeline-org">King Saud University · Riyadh</p>
+          <p class="timeline-date">Jan 2021 – Jan 2026</p>
+        </div>
+        <div class="edu-card reveal">
+          <h3>Diploma in Computer Science</h3>
+          <p class="timeline-org">King Saud University Community College · Riyadh</p>
+          <p class="timeline-date">Aug 2018 – Dec 2020</p>
+        </div>
+        <div class="edu-card reveal">
+          <h3>Languages</h3>
+          <p class="edu-lang">Arabic — Native</p>
+          <p class="edu-lang">English — Professional Working Proficiency</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section container contact" id="contact" aria-labelledby="contact-h">
+      <h2 class="section-title" id="contact-h">Get in touch</h2>
+      <p class="contact-blurb reveal">Open to AI/ML and full-stack roles in Saudi Arabia — and remote opportunities.</p>
+      <p class="contact-links reveal">
+        <a class="btn" href="mailto:eyadalqabbaa@gmail.com">eyadalqabbaa@gmail.com</a>
+        <a class="btn btn-ghost" href="https://linkedin.com/in/eyadalqabbaa" rel="me">LinkedIn</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Eyad Alqabbaa</p>
+      <p class="footer-note">Riyadh, Saudi Arabia</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
