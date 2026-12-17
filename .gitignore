@@ -6,6 +6,14 @@ cv-public.txt
 Eyad_Alqabbaa_CV.pdf
 cv-public*
 
+# --- Dependencies / build output ---
+node_modules/
+dist/
+
+# --- Environment ---
+.env
+.env.*
+
 # --- OS / editor noise ---
 .DS_Store
 Thumbs.db
