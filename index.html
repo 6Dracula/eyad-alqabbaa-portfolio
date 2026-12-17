@@ -70,9 +70,8 @@
 
         <!-- filter tabs -->
         <div class="filter-tabs" role="tablist" aria-label="Filter projects by track">
-          <button class="filter-tab active" role="tab" aria-selected="true" data-filter="all">All <span class="count">5</span></button>
+          <button class="filter-tab active" role="tab" aria-selected="true" data-filter="all">All <span class="count">4</span></button>
           <button class="filter-tab" role="tab" aria-selected="false" data-filter="ai">AI &amp; Full-Stack <span class="count">3</span></button>
-          <button class="filter-tab" role="tab" aria-selected="false" data-filter="data">Data Analysis <span class="count">1</span></button>
           <button class="filter-tab" role="tab" aria-selected="false" data-filter="bi">Power BI / BI <span class="count">1</span></button>
         </div>
 
@@ -209,76 +208,6 @@
             </figure>
           </article>
 
-          <!-- ========== Data analysis (expandable showcase) ========== -->
-          <article class="project project-card project-wide reveal" data-category="data">
-            <div class="project-head">
-              <h3>SaaS Sales &amp; Retention Analysis</h3>
-              <p class="project-sub">Data Analysis · Python, pandas, Matplotlib</p>
-              <ul class="tags">
-                <li>Python</li><li>pandas</li><li>Matplotlib</li><li>cohort analysis</li><li>KPI design</li>
-              </ul>
-            </div>
-            <ul class="project-points">
-              <li><strong>1,680 customers</strong> across 18 monthly cohorts, 518 churned — full lifecycle analysis.</li>
-              <li><strong>Revenue +24.2%</strong> compounded monthly: 8K → 309K SAR per month.</li>
-              <li><strong>Cohort retention</strong> analysis: month-1 holds at 88%, month-6 at 76%.</li>
-              <li><strong>Plan-tier churn:</strong> Enterprise 6.5% vs Starter 38.7% — the annual-contract moat.</li>
-            </ul>
-            <div class="kpi-strip" aria-label="Key performance indicators">
-              <div class="kpi"><span class="kpi-value">2.53M</span><span class="kpi-label">SAR revenue</span></div>
-              <div class="kpi"><span class="kpi-value">1,217</span><span class="kpi-label">active customers</span></div>
-              <div class="kpi"><span class="kpi-value">30.8%</span><span class="kpi-label">churn rate</span></div>
-              <div class="kpi"><span class="kpi-value">246 SAR</span><span class="kpi-label">ARPU</span></div>
-              <div class="kpi"><span class="kpi-value">+24.2%</span><span class="kpi-label">net MRR growth</span></div>
-            </div>
-            <div class="project-actions">
-              <button class="btn btn-ghost show-toggle" data-target="da-showcase" aria-expanded="false" aria-controls="da-showcase">View full showcase</button>
-            </div>
-
-            <div class="showcase" id="da-showcase" hidden>
-              <h4>Key findings</h4>
-              <ol class="findings">
-                <li><strong>Revenue grew 24.2% compounded monthly</strong> — from 8K SAR (2024-07) to a 309K SAR peak (2025-12).</li>
-                <li><strong>Retention is the growth engine.</strong> Month-1 retention holds at 88%, month-3 at 79%, month-6 at 76%. The 2025-05 cohort is the strongest (month-1: 98%).</li>
-                <li><strong>Enterprise is the churn moat.</strong> Enterprise churns at 6.5% vs Starter at 38.7% — annual-contract pricing and onboarding pay off.</li>
-                <li><strong>Healthy plan mix:</strong> Starter drives 8% of volume, but Pro + Business + Enterprise deliver 92% of revenue.</li>
-                <li><strong>ARPU rises with segment maturity</strong> — Enterprise ARPU is a multiple of Starter's, supporting upmarket expansion.</li>
-              </ol>
-
-              <h4>Chart gallery</h4>
-              <div class="gallery">
-                <figure>
-                  <img src="public/images/data-analysis/revenue_growth.png" alt="Monthly revenue growth by signup cohort — 8K to 309K SAR" loading="lazy">
-                  <figcaption>Revenue growth — 24.2% monthly compounding</figcaption>
-                </figure>
-                <figure>
-                  <img src="public/images/data-analysis/cohort_retention.png" alt="Cohort retention curves — month-1 88%, month-6 76%" loading="lazy">
-                  <figcaption>Cohort retention — month-1 88%, month-6 76%</figcaption>
-                </figure>
-                <figure>
-                  <img src="public/images/data-analysis/churn_by_plan.png" alt="Churn rate by plan tier — Enterprise 6.5% vs Starter 38.7%" loading="lazy">
-                  <figcaption>Churn by plan — Enterprise 6.5% vs Starter 38.7%</figcaption>
-                </figure>
-                <figure>
-                  <img src="public/images/data-analysis/plan_mix.png" alt="Revenue share by plan tier — 92% from Pro and above" loading="lazy">
-                  <figcaption>Plan mix — 92% of revenue above Starter</figcaption>
-                </figure>
-                <figure>
-                  <img src="public/images/data-analysis/arpu_by_segment.png" alt="ARPU by customer segment" loading="lazy">
-                  <figcaption>ARPU by segment — upmarket expansion case</figcaption>
-                </figure>
-              </div>
-
-              <h4>Methodology</h4>
-              <ul class="project-points">
-                <li>Seeded generator (<code>generate_data.py</code>, seed 42): 1,680 customers across 18 monthly cohorts; per-customer monthly churn hazard rising before month 6, then decaying; Enterprise protected by 12-month annual contracts.</li>
-                <li>Retention = share of a signup cohort with no churn invoice before month N.</li>
-                <li>Charts rendered with Matplotlib (Agg, dark palette matched to this portfolio, 160 dpi PNG); KPIs exported to <code>kpis.json</code>.</li>
-                <li>Source project: <code>D:\projects\data-analysis-demo</code> — generator, analysis scripts and exports included.</li>
-              </ul>
-            </div>
-          </article>
-
           <!-- ========== Saudi BI dashboard card ========== -->
           <article class="project project-card project-wide reveal" data-category="bi">
             <div class="bi-card-grid">
@@ -363,19 +292,6 @@
                 <li>Mapped network topology, hardware and IP addressing of a live environment; organized server racks and structured cabling.</li>
                 <li>Installed and configured server operating systems with DHCP and DNS; produced logical network diagrams and tested connectivity across server clusters.</li>
                 <li>Monitored uptime with command-line tools, resolved connectivity issues, and presented final architecture recommendations.</li>
-              </ul>
-            </div>
-          </div>
-          <div class="timeline-item reveal">
-            <div class="timeline-date">2025 – 2026</div>
-            <div class="timeline-body">
-              <h3>Freelance Full-Stack &amp; AI Developer</h3>
-              <p class="timeline-org">Self-employed · Riyadh, Saudi Arabia</p>
-              <ul>
-                <li>Designed and shipped DeepGuard AI, the graduation-project deepfake detection platform (Vision Transformer + FastAPI + React).</li>
-                <li>Built OpenClaw, an autonomous AI agent system with skills, schedulers, MCP servers and sub-agent orchestration.</li>
-                <li>Delivered an AI support chat widget with Flask/SQLite backend, n8n routing and Ollama-powered draft replies.</li>
-                <li>Built analytics deliverables: SaaS retention analysis and a Saudi Vision 2030 Power BI dashboard package.</li>
               </ul>
             </div>
           </div>
