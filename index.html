@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Eyad Alqabbaa — Full-Stack Developer &amp; AI Engineer</title>
+  <title>Eyad Alqabbaa — Full-Stack Developer · AI &amp; Automation</title>
   <meta name="description" content="Portfolio of Eyad Alqabbaa — full-stack developer and AI engineer in Riyadh, Saudi Arabia. DeepGuard deepfake detection, OpenClaw AI agent, AI support chat widget, data analysis and Power BI showcases.">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -33,22 +33,23 @@
     <!-- ================= HERO ================= -->
     <section class="hero" id="top">
       <div class="container">
-        <p class="hero-eyebrow">Full-Stack Developer <span class="sep">·</span> AI Engineer <span class="sep">·</span> Riyadh, Saudi Arabia</p>
+        <p class="hero-eyebrow">Full-Stack Developer <span class="sep">·</span> AI &amp; Automation <span class="sep">·</span> Riyadh, Saudi Arabia</p>
         <h1 class="hero-name">Eyad Alqabbaa</h1>
         <p class="hero-bio">
-          I build production-grade web applications and AI systems — from deepfake detection
-          platforms and autonomous AI agents to real-time support widgets and analytics pipelines.
-          Python and TypeScript across the stack, with a soft spot for shipping things that actually run.
+          Computer Science graduate (King Saud University) who takes AI from model to working product —
+          deepfake detection platforms, autonomous agents and support systems with React front ends,
+          Python back ends and automation that runs privately on local LLMs.
         </p>
         <div class="hero-meta">
-          <a href="mailto:eyalqabbaa6@gmail.com">eyalqabbaa6@gmail.com</a>
+          <a href="mailto:eyadalqabbaa@gmail.com">eyadalqabbaa@gmail.com</a>
           <a href="https://github.com/6Dracula" target="_blank" rel="noopener">github.com/6Dracula</a>
+          <a href="https://www.linkedin.com/in/eyadalqabbaa" target="_blank" rel="noopener">linkedin.com/in/eyadalqabbaa</a>
           <span>Riyadh, Saudi Arabia</span>
         </div>
         <dl class="hero-stats">
           <div>
             <dt>BSc</dt>
-            <dd>Computer Science — Al-Zaytoonah University, Jordan (2025)</dd>
+            <dd>Computer Science — King Saud University, Riyadh (2021 – 2026)</dd>
           </div>
           <div>
             <dt>AI · Full-Stack · Data</dt>
@@ -81,13 +82,14 @@
           <article class="project project-featured reveal" data-category="ai">
             <div class="project-head">
               <h3>DeepGuard AI — Deepfake Detection Platform</h3>
-              <p class="project-sub">Flagship project · AI &amp; Full-Stack</p>
+              <p class="project-sub">Graduation project · Flagship · AI &amp; Full-Stack</p>
               <ul class="tags">
-                <li>Python</li><li>React</li><li>TypeScript</li><li>FastAPI</li><li>EfficientNet</li><li>Grad-CAM</li><li>Docker</li>
+                <li>Python</li><li>React</li><li>TypeScript</li><li>FastAPI</li><li>TensorFlow / Keras</li><li>Vision Transformer</li><li>Grad-CAM</li><li>Docker</li>
               </ul>
               <ul class="project-points">
                 <li><strong>Full-stack deepfake detection:</strong> drag &amp; drop analysis with verdict, confidence and explainability heatmap.</li>
-                <li><strong>EfficientNet-B0</strong> image classifier with <strong>Grad-CAM</strong> explainability.</li>
+                <li><strong>Vision Transformer</strong> selected from a ResNet / EfficientNet / ViT benchmark on <strong>190,905 images</strong> — <strong>~91% accuracy</strong> vs 73–79% for the CNNs.</li>
+                <li>Improved detection of <strong>ChatGPT- and Gemini-generated</strong> images by adding generated samples to the training data.</li>
                 <li><strong>FastAPI</strong> backend serving inference; <strong>React + Vite + TypeScript</strong> frontend.</li>
                 <li><strong>Dockerized</strong> deployment pipeline.</li>
                 <li>Real-time preview with <strong>upload → analyze → explain → decide</strong> pipeline.</li>
@@ -121,6 +123,7 @@
               <li><strong>Autonomous agent</strong> with skills, schedulers and multi-channel messaging.</li>
               <li><strong>MCP servers</strong> for tool integration.</li>
               <li>Sub-agent orchestration and long-running task management.</li>
+              <li><strong>Automated content pipeline</strong> — produces AI video, voice narration and images continuously, with skills the agent learns on its own.</li>
               <li><strong>Migrated cloud deployment to local hardware</strong> for cost and data control.</li>
             </ul>
             <figure class="project-diagram" aria-label="OpenClaw architecture diagram">
@@ -165,13 +168,14 @@
               <h3>AI Support Chat Widget</h3>
               <p class="project-sub">AI &amp; Full-Stack · live Flask + SQLite backend</p>
               <ul class="tags">
-                <li>Flask</li><li>SQLite</li><li>Ollama</li><li>JavaScript</li><li>Qwen2.5-Coder</li>
+                <li>Flask</li><li>SQLite</li><li>n8n</li><li>Ollama</li><li>JavaScript</li><li>Qwen2.5-Coder</li>
               </ul>
             </div>
             <ul class="project-points">
               <li><strong>Embeddable support widget</strong> with ticket lifecycle stored in SQLite.</li>
               <li><strong>Flask API</strong> backend (<code>app.py</code> + <code>database.py</code>).</li>
               <li><strong>Qwen2.5-Coder via Ollama</strong> drafts AI replies; humans escalate and close.</li>
+              <li><strong>Privacy-first sessions</strong> — automatic cleanup, instant history clearing on close, inactivity timeouts.</li>
               <li>Agent reads and triages tickets from a local tool (<code>read_ticket.py</code>).</li>
             </ul>
             <figure class="project-diagram" aria-label="AI support chat widget architecture diagram">
@@ -351,26 +355,38 @@
         <h2 class="section-title">Experience</h2>
         <div class="timeline">
           <div class="timeline-item reveal">
-            <div class="timeline-date">2026</div>
+            <div class="timeline-date">Jan – Feb 2026</div>
+            <div class="timeline-body">
+              <h3>Network &amp; Systems Trainee</h3>
+              <p class="timeline-org">Seven Levels · Riyadh, Saudi Arabia</p>
+              <ul>
+                <li>Mapped network topology, hardware and IP addressing of a live environment; organized server racks and structured cabling.</li>
+                <li>Installed and configured server operating systems with DHCP and DNS; produced logical network diagrams and tested connectivity across server clusters.</li>
+                <li>Monitored uptime with command-line tools, resolved connectivity issues, and presented final architecture recommendations.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-date">2025 – 2026</div>
             <div class="timeline-body">
               <h3>Freelance Full-Stack &amp; AI Developer</h3>
               <p class="timeline-org">Self-employed · Riyadh, Saudi Arabia</p>
               <ul>
-                <li>Designed and shipped DeepGuard AI, an end-to-end deepfake detection platform (EfficientNet + FastAPI + React).</li>
+                <li>Designed and shipped DeepGuard AI, the graduation-project deepfake detection platform (Vision Transformer + FastAPI + React).</li>
                 <li>Built OpenClaw, an autonomous AI agent system with skills, schedulers, MCP servers and sub-agent orchestration.</li>
-                <li>Delivered an AI support chat widget with Flask/SQLite backend and Ollama-powered draft replies.</li>
+                <li>Delivered an AI support chat widget with Flask/SQLite backend, n8n routing and Ollama-powered draft replies.</li>
                 <li>Built analytics deliverables: SaaS retention analysis and a Saudi Vision 2030 Power BI dashboard package.</li>
               </ul>
             </div>
           </div>
           <div class="timeline-item reveal">
-            <div class="timeline-date">2024 – 2025</div>
+            <div class="timeline-date">Jan – Mar 2020</div>
             <div class="timeline-body">
-              <h3>Software &amp; AI Projects</h3>
-              <p class="timeline-org">Personal &amp; academic</p>
+              <h3>IT Trainee</h3>
+              <p class="timeline-org">The Technical and Vocational Training Corporation (TVTC) · Riyadh, Saudi Arabia</p>
               <ul>
-                <li>Completed BSc in Computer Science while building production-style systems end to end.</li>
-                <li>Standardized on Python (FastAPI, Flask, pandas) and TypeScript (React, Vite) as primary stack.</li>
+                <li>Diagnosed and resolved hardware, software and connectivity issues for staff in an IT support placement.</li>
+                <li>Maintained routine systems and wrote technical documentation.</li>
               </ul>
             </div>
           </div>
@@ -392,7 +408,7 @@
           <div class="skill-group reveal">
             <h3>AI / ML</h3>
             <ul class="tags">
-              <li>EfficientNet</li><li>Grad-CAM</li><li>Ollama</li><li>LLM agents</li><li>MCP</li><li>prompting</li>
+              <li>TensorFlow / Keras</li><li>EfficientNet</li><li>Grad-CAM</li><li>Ollama</li><li>LLM agents</li><li>MCP</li><li>prompting</li>
             </ul>
           </div>
           <div class="skill-group reveal">
@@ -416,7 +432,7 @@
           <div class="skill-group reveal">
             <h3>Tooling</h3>
             <ul class="tags">
-              <li>Git</li><li>GitHub</li><li>Vercel</li><li>VS Code</li><li>Windows / Linux</li>
+              <li>Git</li><li>GitHub</li><li>Vercel</li><li>n8n</li><li>Networking (DHCP/DNS)</li><li>VS Code</li><li>Windows / Linux</li>
             </ul>
           </div>
         </div>
@@ -430,8 +446,13 @@
         <div class="edu-grid">
           <div class="edu-card reveal">
             <h3>BSc Computer Science</h3>
-            <p>Al-Zaytoonah University, Jordan</p>
-            <p class="edu-lang">2025</p>
+            <p>King Saud University, Riyadh</p>
+            <p class="edu-lang">Jan 2021 – Jan 2026</p>
+          </div>
+          <div class="edu-card reveal">
+            <h3>Diploma in Computer Science</h3>
+            <p>King Saud University Community College, Riyadh</p>
+            <p class="edu-lang">Aug 2018 – Dec 2020</p>
           </div>
           <div class="edu-card reveal">
             <h3>Arabic</h3>
@@ -439,7 +460,7 @@
           </div>
           <div class="edu-card reveal">
             <h3>English</h3>
-            <p>Fluent</p>
+            <p>Professional working proficiency</p>
           </div>
         </div>
       </div>
@@ -450,12 +471,13 @@
       <div class="container">
         <h2 class="section-title">Contact</h2>
         <p class="contact-blurb">
-          Open to full-stack and AI engineering work — product teams, agencies and founders.
+          Open to AI/ML and full-stack roles in Saudi Arabia — product teams, agencies and founders.
           Fastest route is email; code is on GitHub.
         </p>
         <div class="contact-links">
-          <a class="btn" href="mailto:eyalqabbaa6@gmail.com">eyalqabbaa6@gmail.com</a>
+          <a class="btn" href="mailto:eyadalqabbaa@gmail.com">eyadalqabbaa@gmail.com</a>
           <a class="btn btn-ghost" href="https://github.com/6Dracula" target="_blank" rel="noopener">github.com/6Dracula</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/eyadalqabbaa" target="_blank" rel="noopener">linkedin.com/in/eyadalqabbaa</a>
         </div>
       </div>
     </section>
@@ -511,7 +533,7 @@
 
       <h4 class="dg-heading">Technical highlights</h4>
       <ul class="project-points dg-highlights">
-        <li><strong>EfficientNet-B0</strong> image classifier, fine-tuned for synthetic vs. real media.</li>
+        <li><strong>Vision Transformer</strong> (~91% accuracy) — selected from a ResNet / EfficientNet / ViT benchmark on 190,905 images.</li>
         <li><strong>Grad-CAM</strong> explainability — every verdict ships with a region-level heatmap, not just a score.</li>
         <li><strong>FastAPI</strong> inference backend; <strong>React + Vite + TypeScript</strong> frontend with real-time preview.</li>
         <li><strong>Dockerized</strong> for reproducible deployment.</li>
